@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-BOOK STALL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <span style="font-size: 24px;">📚</span>
+                <h1>E-BOOK STALL</h1>
+            </div>
+            <div style="font-size: 14px; color: var(--text-muted);">Digital Library</div>
+        </header>
+
+        <!-- Breadcrumb / Back Navigation (Dynamic) -->
+        <div id="nav-controls" class="hidden" style="margin-bottom: 24px;">
+            <button onclick="goBack()" class="btn-secondary">← Back</button>
+            <span id="current-section-title"
+                style="margin-left: 16px; font-weight: 600; color: var(--text-muted);"></span>
+        </div>
+
+        <main>
+            <!-- 1. Class Selection -->
+            <div id="class-container">
+                <h2>Select Category</h2>
+                <div class="grid">
+                    <button class="card-btn" onclick="showSubjects('1st Class')">1st Class</button>
+                    <button class="card-btn" onclick="showSubjects('2nd Class')">2nd Class</button>
+                    <button class="card-btn" onclick="showSubjects('3rd Class')">3rd Class</button>
+                    <button class="card-btn" onclick="showSubjects('4th Class')">4th Class</button>
+                    <button class="card-btn" onclick="showSubjects('5th Class')">5th Class</button>
+                    <button class="card-btn" onclick="showSubjects('6th Class')">6th Class</button>
+                    <button class="card-btn" onclick="showSubjects('7th Class')">7th Class</button>
+                    <button class="card-btn" onclick="showSubjects('8th Class')">8th Class</button>
+                    <button class="card-btn" onclick="showSubjects('9th Class')">9th Class</button>
+                    <button class="card-btn" onclick="showSubjects('10th Class')">10th Class</button>
+                    <button class="card-btn" onclick="showSubjects('11th Class')">11th Class</button>
+                    <button class="card-btn" onclick="showSubjects('12th Class')">12th Class</button>
+                    <button class="card-btn" onclick="showSubjects('Diploma')">Diploma</button>
+                    <button class="card-btn" onclick="showSubjects('B.Tech')">B.Tech</button>
+                </div>
+            </div>
+
+            <!-- 2. Subject Selection -->
+            <div id="subject-selection" class="hidden">
+                <div id="subjects" class="list-view"></div>
+            </div>
+
+            <!-- 3. Book Selection -->
+            <div id="books-container" class="hidden">
+                <div id="books" class="list-view"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Cart Button -->
+    <div class="cart-floater" onclick="openCart()">
+        <span>🛒</span>
+        <span id="cart-count">0</span>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal-overlay hidden">
+        <div class="modal">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h2 style="margin: 0;">Shopping Cart</h2>
+                <button onclick="closeCart()"
+                    style="background: none; border: none; color: #666; font-size: 20px; cursor: pointer;">✕</button>
+            </div>
+
+            <div id="cart-items">
+                <!-- Items go here -->
+                <p style="color: var(--text-muted); text-align: center;">Your cart is empty.</p>
+            </div>
+
+            <div class="cart-actions">
+                <button onclick="closeCart()" class="btn-secondary">Close</button>
+                <button onclick="checkout()" class="btn-primary">Download All</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

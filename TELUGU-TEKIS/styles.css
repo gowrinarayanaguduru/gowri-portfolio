@@ -1,0 +1,228 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: #ff0000;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+/* Hero Section */
+.hero {
+    height: 85.5vh; /* Full screen height */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Pushes text to the bottom */
+    align-items: center;
+    text-align: center;
+    padding-bottom: 50px; /* Space from bottom */
+    
+    background: url('assets/logo.png') center center no-repeat, 
+                url('assets/logo.png') repeat; /* Centered main logo with tiled background */
+    background-size: contain, 200px; /* Main logo fits, tiles adjust */
+}
+  
+.hero h2 {
+    font-size: 32px;
+    
+    padding: 15px 25px;
+    border-radius: 10px;
+    color: #ffd700;
+}
+
+
+
+/* Movie List */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 20px;
+    max-width: 900px; /* Adjust width as needed */
+    margin: auto;
+}
+
+.movie-card {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+    width: 100%;
+    position: relative;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    background: #333;
+}
+
+/* Left-Right Zig-Zag Effect */
+.movie-card:nth-child(odd) {
+    justify-self: start; /* Align to left */
+}
+
+.movie-card:nth-child(even) {
+    justify-self: end; /* Align to right */
+}
+
+.movie-card img {
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.movie-card p {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+}
+
+button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #ffd700;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #ffae00;
+}
+
+/* Search Bar */
+.search-bar {
+    margin: 20px auto;
+    width: 50%;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+}
+
+/* Login Page */
+.login-form {
+    margin-top: 50px;
+}
+
+.login-form input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 80%;
+    max-width: 300px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+.login-form button {
+    margin-top: 10px;
+}
+
+/* Watchlist */
+.watchlist {
+    padding: 20px;
+}
+
+#watchlistGrid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Movie Player */
+.player {
+    margin-top: 30px;
+}
+
+video {
+    width: 80%;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+}
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #222;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.login-container input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    background: #ff0000;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #cc0000;
+}
+
+.error-message {
+    color: #ff0000;
+    margin-top: 10px;
+}
+

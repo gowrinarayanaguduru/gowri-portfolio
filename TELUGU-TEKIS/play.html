@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Movie - TELUGU TEKIS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>TELUGU TEKIS</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="watchlist.html">Watchlist</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+    <section class="player-container">
+        <h2 id="movieTitle">Loading...</h2>
+        <video id="moviePlayer" controls autoplay>
+            Your browser does not support the video tag.
+        </video>
+    </section>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            let urlParams = new URLSearchParams(window.location.search);
+            let movie = urlParams.get("movie");
+            let movieURLs = {
+                "Salaar": "movies/salaar.mp4",
+                "Buddy": "movies/Buddy.mp4",
+                "Devara": "movies/Devara.mp4",
+                "Kalki": "movies/Kalki.mp4",
+                "Premalu": "movies/Premalu.mp4"
+            };
+            if (movie && movieURLs[movie]) {
+                document.getElementById("movieTitle").textContent = movie;
+                document.getElementById("moviePlayer").src = movieURLs[movie];
+            } else {
+                document.getElementById("moviePlayer").innerHTML = "<p>Movie not available</p>";
+            }
+        });
+    </script>
+</body>
+</html>
