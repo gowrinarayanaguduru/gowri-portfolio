@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guduru Gowri Narayana — Portfolio</title>
+  <link rel="stylesheet" href="portfolio_styles.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav-flex">
+      <div class="brand">GUDURU GOWRI NARAYANA</div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>Building the Future<br>Pixel by Pixel.</h1>
+      <p class="subtitle">Aspiring Web Developer & OS Architect. Creating immersive web experiences and low-level
+        systems.</p>
+      <div style="display: flex; gap: 16px;">
+        <a href="resume(GUDURU GOWRI NARAYANA).pdf" class="btn" download>Download Resume</a>
+        <a href="mailto:gowrinarayanaguduru@gmail.com"
+          style="padding: 12px 0; font-size: 14px; margin-left:10px; color: var(--text-muted);">Contact Me →</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Work</h2>
+      <div class="grid">
+        <!-- Devil OS: Featured Project -->
+        <div class="card featured">
+          <span class="card-meta" style="color: #ff0033;">Operating System</span>
+          <h3>DEVIL OS</h3>
+          <p>A custom operating system built from scratch in C and Assembly. Featuring the "Elite Dark" UI,
+            glassmorphism, custom kernel, and VBE graphics.</p>
+          <button onclick="openProjectModal('devilos.html', 'DEVIL OS')" class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: #ff0033; font-weight: 700;">View
+            Project & Download ISO →</button>
+        </div>
+
+        <!-- Bhajarang -->
+        <div class="card">
+          <span class="card-meta">Voice AI</span>
+          <h3>Bhajarang Voice Assistant</h3>
+          <p>An intelligent voice-controlled assistant designed to perform system tasks and web searches.</p>
+          <button onclick="openProjectModal('BHEJARANG/old.html', 'Bhajarang Voice AI')" class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: var(--accent); font-weight: 700;">View
+            Project →</button>
+        </div>
+
+        <!-- Library Management -->
+        <div class="card">
+          <span class="card-meta">System Application</span>
+          <h3>Library Management System</h3>
+          <p>A comprehensive system to manage library resources, track book lending, and handle user memberships
+            efficiently.</p>
+          <button onclick="openProjectModal('Library-Management-master/index.html', 'Library Management System')"
+            class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: var(--accent); font-weight: 700;">View
+            Project →</button>
+        </div>
+
+        <!-- Telugu Takis -->
+        <div class="card">
+          <span class="card-meta">Prototype</span>
+          <h3>Telugu Takis (OTT)</h3>
+          <p>A functional prototype for a regional OTT streaming platform with user authentication and content playback.
+          </p>
+          <button onclick="openProjectModal('TELUGU-TEKIS/index.html', 'Telugu Takis OTT')" class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: var(--accent); font-weight: 700;">View
+            Project →</button>
+        </div>
+
+        <!-- File Recognition -->
+        <div class="card">
+          <span class="card-meta">System Tool</span>
+          <h3>File Recognition System</h3>
+          <p>Utility software to identify and classify file types based on signatures and metadata.</p>
+          <button onclick="openProjectModal('FILE%20RECOGNITION/index.html', 'File Recognition System')"
+            class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: var(--accent); font-weight: 700;">View
+            Project →</button>
+        </div>
+
+        <!-- Task Manager -->
+        <div class="card">
+          <span class="card-meta">Web App</span>
+          <h3>Task Manager</h3>
+          <p>A productivity application for organizing daily tasks with priority levels and reminders.</p>
+          <button onclick="openProjectModal('task%20manger/index.html', 'Task Manager')" class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: var(--accent); font-weight: 700;">View
+            Project →</button>
+        </div>
+
+        <!-- E-Commerce -->
+        <div class="card">
+          <span class="card-meta">Full Stack</span>
+          <h3>E-Commerce Platform</h3>
+          <p>A feature-rich online shopping application capable of handling product listings, shopping carts, and secure
+            user transactions.</p>
+          <button onclick="openProjectModal('e-commerce/index.html', 'E-Commerce Platform')" class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: var(--accent); font-weight: 700;">View
+            Project →</button>
+        </div>
+
+        <!-- E-Book Stall -->
+        <div class="card">
+          <span class="card-meta">Web Platform</span>
+          <h3>E-Book Stall</h3>
+          <p>An interactive digital platform designed for browsing, purchasing, and reading e-books with a user-friendly
+            interface.</p>
+          <button onclick="openProjectModal('e%20store/index.html', 'E-Book Stall')" class="btn-link"
+            style="background:none; border:none; padding:0; cursor:pointer; font-family:inherit; color: var(--accent); font-weight: 700;">View
+            Project →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <span class="chip">Java</span>
+        <span class="chip">C Programming</span>
+        <span class="chip">Python</span>
+        <span class="chip">HTML5 & CSS3</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">SQL / MySQL</span>
+        <span class="chip">MongoDB</span>
+        <span class="chip">Firebase</span>
+        <span class="chip">Figma</span>
+        <span class="chip">Adobe Photoshop</span>
+        <span class="chip">Cloud Security</span>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card" style="margin-bottom: 24px;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+          <h3 style="margin: 0;">Networking Intern</h3>
+          <span style="color: var(--text-muted); font-size: 13px;">Oct 2024 – Dec 2024</span>
+        </div>
+        <div style="color: var(--accent); font-size: 14px; margin-bottom: 12px;">Zscaler (via EduSkills)</div>
+        <p>Gained hands-on experience in cloud security, network configuration, and troubleshooting. Collaborated on
+          industry trends and workshops.</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="card-meta">2023 - 2026 (Expected)</span>
+          <h3>Diploma in Computer Engineering</h3>
+          <p>ALITS, Andhra Pradesh</p>
+        </div>
+        <div class="card">
+          <span class="card-meta">2023</span>
+          <h3>Secondary School Certificate</h3>
+          <p>B.S.R MPL Boys High School</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="card-meta">Email</span>
+          <h3><a href="mailto:gowrinarayanaguduru@gmail.com">gowrinarayanaguduru@gmail.com</a></h3>
+        </div>
+        <div class="card">
+          <span class="card-meta">Phone</span>
+          <h3>9985369590</h3>
+        </div>
+        <div class="card">
+          <span class="card-meta">LinkedIn</span>
+          <h3><a href="https://www.linkedin.com/in/gowri-narayana-narayana" target="_blank">gowri-narayana-narayana</a>
+          </h3>
+        </div>
+        <div class="card">
+          <span class="card-meta">Address</span>
+          <h3>Dharmavaram, Andhra Pradesh – 515671</h3>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Guduru Gowri Narayana • Built from scratch</p>
+      <p style="color: #333;">Dharmavaram • 9985369590</p>
+    </div>
+  </footer>
+
+  <!-- Project Viewer Modal -->
+  <div id="projectModal" class="project-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span id="modalTitle" class="modal-title">Project Preview</span>
+        <button class="close-modal" onclick="closeProjectModal()">×</button>
+      </div>
+      <iframe id="projectFrame" class="project-frame" src=""></iframe>
+    </div>
+  </div>
+
+  <script src="portfolio_script.js"></script>
+  <script>
+    function openProjectModal(url, title) {
+      const modal = document.getElementById('projectModal');
+      const frame = document.getElementById('projectFrame');
+      const modalTitle = document.getElementById('modalTitle');
+
+      frame.src = url;
+      modalTitle.innerText = title || "Project View";
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('projectModal');
+      const frame = document.getElementById('projectFrame');
+
+      modal.classList.remove('active');
+      setTimeout(() => {
+        frame.src = ''; // Clear source to stop media/scripts
+      }, 300); // Wait for transition
+      document.body.style.overflow = '';
+    }
+
+    // Close on click outside
+    document.getElementById('projectModal').addEventListener('click', (e) => {
+      if (e.target === document.getElementById('projectModal')) {
+        closeProjectModal();
+      }
+    });
+  </script>
+</body>
+
+</html>
